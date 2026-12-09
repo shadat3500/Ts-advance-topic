@@ -1,0 +1,27 @@
+{
+  "name": "typescript-for-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "part1": "tsx src/01-generics.ts",
+    "part2": "tsx src/02-utility-mapped-types.ts",
+    "part3": "tsx src/03-discriminated-unions.ts",
+    "part4": "tsx src/04-type-guards-satisfies.ts",
+    "part5": "tsx src/05-zod.ts",
+    "part6": "tsx src/06-express.ts",
+    "part7": "tsx src/07-typed-events.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
